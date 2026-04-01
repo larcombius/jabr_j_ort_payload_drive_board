@@ -1,0 +1,3 @@
+[submodule "PCBs/component-library"]
+	path = PCBs/component-library
+	url = https://github.com/ben5049/component-library
