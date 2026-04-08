@@ -453,6 +453,52 @@
 			)
 		)
 	)
+	(sheet
+		(at 222.25 93.98)
+		(size 22.86 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f0f1ee04-4b2a-46a8-902d-512201946b02")
+		(property "Sheetname" "Stepper_Drivers"
+			(at 222.25 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "stepper_drives.kicad_sch"
+			(at 222.25 135.2046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "payload_drive_board"
+				(path "/ca352ac1-e07b-42c3-9084-33e3adb9dda0"
+					(page "5")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

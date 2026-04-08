@@ -654,7 +654,7 @@
         "uuid": "ca352ac1-e07b-42c3-9084-33e3adb9dda0"
       }
     ],
-    "used_designators": "",
+    "used_designators": "J1-3",
     "variants": []
   },
   "sheets": [
@@ -673,6 +673,10 @@
     [
       "d4501f4c-5be6-4744-a454-374b555a4a53",
       "Power In"
+    ],
+    [
+      "f0f1ee04-4b2a-46a8-902d-512201946b02",
+      "Stepper_Drivers"
     ]
   ],
   "text_variables": {},
